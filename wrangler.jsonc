@@ -1,0 +1,10 @@
+// Hanbang: one-click install with the "Deploy to Cloudflare" button (README).
+// The database is created automatically (no ID needed); tables are created on first visit.
+{
+  "name": "hanbang-test",
+  "main": "skills/hanbang/template/src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "d1_databases": [{ "binding": "DB", "database_name": "hanbang-test-db","database_id": "8a38c667-ac52-4fec-b16a-d7e071d1a8d6" }],
+  "triggers": { "crons": ["17 3 * * *"] }
+}
